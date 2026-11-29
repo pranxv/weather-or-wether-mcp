@@ -1,0 +1,27 @@
+[project]
+name = "weather-or-wether-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kushal Pranav Kumar Gangupomu", email = "kushalpranavkumar@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp>=2.3.0",
+    "mcp-server>=0.1.4",
+]
+
+[project.scripts]
+weather-or-wether-mcp = "weather_or_wether_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
